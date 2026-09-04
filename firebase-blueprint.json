@@ -1,0 +1,30 @@
+{
+  "entities": {
+    "CafeDoc": {
+      "title": "Cafe Document",
+      "description": "Stores cafe profile and published menu items",
+      "type": "object",
+      "properties": {
+        "profile": {
+          "type": "object",
+          "description": "Cafe branding and configuration profile"
+        },
+        "menuItems": {
+          "type": "array",
+          "description": "List of active dishes and items for this cafe"
+        },
+        "updatedAt": {
+          "type": "number",
+          "description": "Timestamp of last sync"
+        }
+      },
+      "required": ["profile", "menuItems", "updatedAt"]
+    }
+  },
+  "firestore": {
+    "/cafes/{cafeId}": {
+      "schema": "CafeDoc",
+      "description": "Global cafe instances accessible via QR code"
+    }
+  }
+}

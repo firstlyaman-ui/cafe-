@@ -1,0 +1,7 @@
+{
+  "name": "CafeQR - Menu & Cash Ordering",
+  "description": "Mobile-first QR menu and cash ordering system for small cafes with dine-in/takeaway modes, preparation timers, and cashier kitchen management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
